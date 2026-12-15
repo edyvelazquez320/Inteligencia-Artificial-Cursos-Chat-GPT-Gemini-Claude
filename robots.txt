@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edyvelazquez320.github.io/Inteligencia-Artificial-Cursos-Chat-GPT-Gemini-Claude/sitemap.xml
 
